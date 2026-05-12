@@ -1,0 +1,18 @@
+{
+  "python-envs.defaultEnvManager": "ms-python.python:conda",
+  "python-envs.defaultPackageManager": "ms-python.python:conda",
+  "python-envs.pythonProjects": [],
+  "ROS2.distro": "humble",
+  "python.autoComplete.extraPaths": [
+    "/home/sumanth/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages",
+    "/home/sumanth/ros2_ws/install/cutom_interface/local/lib/python3.10/dist-packages",
+    "/opt/ros/humble/lib/python3.10/site-packages",
+    "/opt/ros/humble/local/lib/python3.10/dist-packages"
+  ],
+  "python.analysis.extraPaths": [
+    "/home/sumanth/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages",
+    "/home/sumanth/ros2_ws/install/cutom_interface/local/lib/python3.10/dist-packages",
+    "/opt/ros/humble/lib/python3.10/site-packages",
+    "/opt/ros/humble/local/lib/python3.10/dist-packages"
+  ]
+}
