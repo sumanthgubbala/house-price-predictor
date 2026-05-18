@@ -1,4 +1,12 @@
-.vscode/browse.vc.db-shm
+# vscode database files
 .vscode/*.db
-.vscode/*.db-shm
 .vscode/*.db-wal
+.vscode/*.db-shm
+
+# data files — use DVC instead
+data/*.csv
+data/*.parquet
+
+# dvc local storage — never commit this
+dvc-storage/
+EOF
