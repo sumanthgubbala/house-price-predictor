@@ -1,0 +1,5 @@
+outs:
+- md5: d16b84ace605b034547e72d04fc6b9a0
+  size: 815929
+  hash: md5
+  path: xgboost.pkl
