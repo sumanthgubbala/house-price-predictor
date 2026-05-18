@@ -1,0 +1,4 @@
+.vscode/browse.vc.db-shm
+.vscode/*.db
+.vscode/*.db-shm
+.vscode/*.db-wal
